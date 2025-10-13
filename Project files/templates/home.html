@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Hematovision</title>
+</head>
+<body>
+    <h1 style="color: white; text-align: center; background-color: red; font-family: Arial; padding: 5px">Welcome to HematoVision</h1>
+
+    <h1 style="color: red; font-family: Arial">About Blood Cells</h1>
+    <p style="font-family: arial; text-align: left">Blood cells are vital components of our body, playing essential roles in immunity, oxygen transport, and clotting. Understanding different types of blood cells is crucial for diagnosing various medical conditions.</p>
+    <br><br><br><br>
+
+    <h1 style="color: red; text-align: center; font-family: arial">Predict Blood Cell Type</h1>
+    <p style="font-family: arial; text-align: center">Upload an image of a blood cell to determine its type using our state-of-the-art classification model</p>
+
+    <form method="POST" action="/" enctype="multipart/form-data" style="text-align: center;">
+        <input type="file" name="file" id="imgselect" style="display: block; width: 150px; margin: 0 auto;">
+        <br><br>
+        <button type="submit" style="display: block; width: 100px; height:30px; margin: 0 auto; color: whitesmoke; background-color: red; border: 0px; font-family: Arial, Helvetica, sans-serif;">Predict</button>
+    </form>
+</body>
+</html>

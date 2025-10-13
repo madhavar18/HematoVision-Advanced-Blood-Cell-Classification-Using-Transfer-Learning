@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Prediction Result</title>
+</head>
+<body>
+    <h1 style="text-align: center; background-color: red; color: white; font-family: Arial;">Prediction Result</h1>
+    <br><br>
+    <h3 style="text-align: center; font-family: Arial, Helvetica, sans-serif;">Predicted Class: {{ class_label }}</h3>
+    <br>
+    <div style="text-align: center;">
+        <img src="data:image/png;base64,{{ img_data }}" alt="Uploaded Image" style="max-width: 400px; max-height: 400px;">
+    </div>
+    <br><br>
+    <form action="/" method="GET" style="text-align: center;">
+        <button type="submit" style="display: block; width: 150px; height:30px; margin: 0 auto; color: whitesmoke; background-color: red; border: 0px; font-family: Arial, Helvetica, sans-serif;">Upload Another Image</button>
+    </form>
+</body>
+</html>

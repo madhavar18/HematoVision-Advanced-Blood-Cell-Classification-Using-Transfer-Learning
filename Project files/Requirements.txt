@@ -1,0 +1,9 @@
+os
+numpy
+matplotlib
+tensorflow
+sklearn
+keras
+pandas
+cv2
+flask
