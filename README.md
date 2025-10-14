@@ -32,7 +32,7 @@ bashpip install -r requirements.txt
 Place the trained model file Blood Cell_TL_weighted.h5 in the project root.
 
 Project Structure
-texthematovision/
+text hematovision/
 │   app.py            # Flask application
 │   HematovisionResNetModel.h5  # Trained model
 │   requirements.txt  # Dependencies
